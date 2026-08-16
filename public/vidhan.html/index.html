@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI News Verifier | DY Patil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TruthScanner</h1>
+            <p>AI-Powered Fake News Detection Tool</p>
+        </header>
+
+        <main>
+            <textarea id="newsInput" placeholder="Paste the news headline or article here..."></textarea>
+            <button onclick="analyzeNews()" id="btn">Analyze Credibility</button>
+
+            <div id="resultSection" class="hidden">
+                <div class="meter-container">
+                    <div id="meter"></div>
+                </div>
+                <h2 id="resultText">Scanning...</h2>
+                <p id="details">Connecting to AI server...</p>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
